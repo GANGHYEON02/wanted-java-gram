@@ -52,10 +52,10 @@ public class PracController {
 
             Scanner sc = new Scanner(System.in);
             System.out.print("주민번호를 입력하세요(- 포함, 공백 없이) : ");
-            char genderNum = sc.next().charAt(7);
+            char gn = sc.next().charAt(7);
 
-            String gender = (genderNum == '1' || genderNum == '3') ? "남자" : "여자";
-            System.out.println(gender);
+            String g = (gn == '1' || gn == '3') ? "남자" : "여자";
+            System.out.println(g);
     }
     public void practice5() {
         Scanner sc = new Scanner(System.in);
