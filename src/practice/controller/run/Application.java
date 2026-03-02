@@ -7,7 +7,7 @@ public class Application {
     public static void main(String[] args) {
 
         LoopPractice lp = new LoopPractice();
-        lp.practice12();
+        lp.practice14();
     }
 
 }

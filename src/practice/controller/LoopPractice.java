@@ -214,11 +214,32 @@ public class LoopPractice {
     }
     public void practice13() {
         Scanner sc = new Scanner(System.in);
-        System.out.println("문자열 : ");
+        System.out.print("문자열 : ");
         String str = sc.nextLine();
-        System.out.println("찾고자 하는 문자 : ");
-        char str2 = sc.next();
+        System.out.print("찾고자 하는 문자 : ");
+        char str2 = sc.next().charAt(0);
 
+        int count = 0;
+
+        for (int i = 0; i < str.length(); i++) {
+            if (str.charAt(i) == str2) {
+                count++;
+            }
+        }
+        System.out.println("포함된 갯수 : " + count);
 
     }
+    public void practice14() {
+        int money = 70;
+        int max = 10000;
+        int i;
+
+        for (i = 1; (i-1) * money < max; i++) {
+            int num = i * money;
+
+            System.out.println(i + "회 모금액 : " + num);
+        }
+        System.out.println("총 모금횟수 : " + (i - 1) + "회");
+    }
+
 }
